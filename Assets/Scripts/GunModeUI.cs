@@ -40,7 +40,6 @@ public class GunModeUI : MonoBehaviour
 
     void Start()
     {
-        // Set the correct state immediately when the scene loads
         if (tetherGun != null)
             UpdateUI(tetherGun.CurrentMode);
     }

@@ -90,7 +90,6 @@ public class TetherGun : MonoBehaviour
     {
         if (!isTethered) return;
 
-        // Update anchor if the surface moves
         if (anchoredObject != null)
             anchorPoint = anchoredObject.transform.TransformPoint(
                 anchoredObject.transform.InverseTransformPoint(anchorPoint));

@@ -10,7 +10,6 @@ public class Hazard : MonoBehaviour
         }
     }
 
-    // Also handle trigger-based hazards (spikes, zones)
     void OnTriggerEnter2D(Collider2D col)
     {
         if (col.CompareTag("Player"))
